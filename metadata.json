@@ -1,0 +1,5 @@
+{
+  "name": "BA Cluster AI Analyst",
+  "description": "Web application for analyzing and clustering Business Area (BA) data from CSV using Gemini API",
+  "requestFramePermissions": []
+}
